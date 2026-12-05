@@ -11,7 +11,7 @@
   <summary>byi</summary>
   ┈┈・ ✦ ・┈┈<br>
 I have a really low attention span, so i might not focus on you properly.<br>
-Very into Royalteth. If you don't like that ship, please don't interact w/ me. (/pos)<br>
+Very into Royalteeth. If you don't like that ship, please don't interact w/ me. (/pos)<br>
 
 ┈┈・ ✦ ・┈┈
 </details>
@@ -22,7 +22,7 @@ Very into Royalteth. If you don't like that ship, please don't interact w/ me. (
   <summary>comf/kins</summary>
 
 ┈┈・ ✦ ・┈┈<br>
-***Caine***, ***Avery***, Tisha, Teardrop, First Milk Cookie, Ralsei, Four, Squiddo, Queenie, Astro, Soulvester, Marceline, Martian //
+***Caine***, ***Avery***, Reimu Hakurei, Tisha, Teardrop, First Milk Cookie, Ralsei, Gaty, Gangle, Queenie, Astro, Soulvester, Marceline, Martian //
 love em all <3 please dont use these characters against me.<br>
 ┈┈・ ✦ ・┈┈
 
