@@ -3,19 +3,16 @@
   <tr>
     <!-- LEFT COLUMN: LOCKED IMAGE SIZE -->
     <td  align="center" width="290" valign="middle">
-      <img  height="1800" alt="tumblr_28e6e327ea37aaf97c5baf624592d2f3_ec396540_2048" src="https://github.com/user-attachments/assets/41fedc9c-1f32-4d8d-909d-8f9b7aa482a9" />
+      <img width="500" alt="tumblr_6cad8f13928fda0aee927aa2e1bcded0_b22b9172_500" src="https://github.com/user-attachments/assets/09e534bc-8b08-4161-89a0-8dd481295493" />
       <div align="center">
 
 
 <details>
   <summary>byi</summary>
   ┈┈・ ✦ ・┈┈<br>
-Caine. I'm a heavy Caine fictionkin..<br>
-  I ship RoyalTeeth.<br>
-  Discomfort from Caine kindoubles. IWC, may interact.<br>
-Online by SAT-SUN, probably<br>
-Yumeshippers may interact!!!<br>
-I'm not fond of gifting.<br>
+I have a really low attention span, so i might not focus on you properly.<br>
+Very into Royalteth. If you don't like that ship, please don't interact w/ me. (/pos)<br>
+
 ┈┈・ ✦ ・┈┈
 </details>
 
@@ -33,10 +30,8 @@ love em all <3 please dont use these characters against me.<br>
     <!-- RIGHT COLUMN: FIXED TEXT WIDTH -->
     <td align="center" width="230" valign="middle">
 
-He/They/Cat/Fang<br>
-Non-Binary<br>
-Minor<br>
-Caine ***Fictionkin***
+Tyzu/Avie<br>
+***Caine*** Fictionlink & Gangle Fictionhearted
       
 <details>
   <summary>fndm/cmty</summary>
@@ -44,7 +39,7 @@ Caine ***Fictionkin***
   ┈┈・ ✦ ・┈┈
   
 ***TADC***, Typology, Dandys World<br>
- Meeleniacs, HFJOne, Pressure (dont support the creator)<br>
+ Meeleniacs, HFJOne, Pressure (*dont support zeal*)<br>
   Knights of Guinevere, AWTDE, Block Tales<br>
    Fact Attack Adventures, Mairuma<br>
   
