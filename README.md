@@ -1,3 +1,4 @@
+<div align=center>
 <table>
   <tr>
     <!-- LEFT COLUMN: LOCKED IMAGE SIZE -->
